@@ -612,7 +612,7 @@ def page_home(posts):
 <section class="section">
   <div class="container">
     <div class="section-head"><div><span class="eyebrow">Opiniones</span><h2>Lo que dicen nuestros huéspedes</h2></div>
-      <div class="score"><span class="big">{SITE['rating']}</span><span>Superanfitriona · {SITE['reviews']} evaluaciones<br>Entre el 5 % de alojamientos que más gustan</span></div></div>
+      <div class="score"><span class="big">{SITE['rating']}</span><span>Superanfitriona · {SITE['reviews']} evaluaciones<br>Recomendación del viajero en Airbnb</span></div></div>
     <div class="reviews">{reviews}</div>
     <p style="margin-top:20px"><a href="{book_url()}" target="_blank" rel="noopener">Leer todas las opiniones en Airbnb →</a></p>
   </div>
@@ -705,7 +705,7 @@ def page_apartment():
 <!-- 3. Opiniones, junto al botón de reservar -->
 <section class="section alt">
   <div class="container">
-    <div class="section-head"><div><span class="eyebrow">Opiniones</span><h2>{SITE['rating']} de 5 en {SITE['reviews']} evaluaciones</h2><p>Superanfitriona en Airbnb y entre el 5 % de alojamientos que más gustan.</p></div>
+    <div class="section-head"><div><span class="eyebrow">Opiniones</span><h2>{SITE['rating']} de 5 en {SITE['reviews']} evaluaciones</h2><p>Superanfitriona y Recomendación del viajero: uno de los alojamientos favoritos de Airbnb, en el 5 % que más gusta a los huéspedes.</p></div>
       <a class="btn btn-primary" href="{book_url()}" target="_blank" rel="noopener">Reservar en Airbnb</a></div>
     <div class="reviews">{review_cards(REVIEWS)}</div>
     <p style="margin-top:20px"><a href="{book_url()}" target="_blank" rel="noopener">Leer todas las opiniones en Airbnb</a></p>
