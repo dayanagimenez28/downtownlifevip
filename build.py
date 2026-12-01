@@ -34,7 +34,7 @@ SITE = {
     "email": "",         # ej. "hola@downtownlifemargarita.com"
     "address": "Pampatar, Isla de Margarita, Venezuela",   # zona aproximada: la dirección exacta se envía tras reservar
     "maps": "https://www.google.com/maps/search/?api=1&query=Pampatar,+Nueva+Esparta,+Venezuela",
-    "rating": "5,0", "rating_num": 5.0, "reviews": 75, "years": 3,
+    "rating": "5,0", "rating_num": 5.0, "reviews": 76, "years": 3,
     # Anuncios y medición (vacíos = desactivado; la web funciona igual sin ellos)
     "meta_pixel": "",           # ID del Píxel de Meta. Desactivado mientras la cuenta de Meta esté inhabilitada (el píxel era 2029927561036295)
     "ga4": "G-FFNQWNHT4G",
@@ -418,6 +418,7 @@ def breadcrumbs(p, items, lang="es"):
 
 # ---------------------------------------------------------------- datos del apartamento
 REVIEWS = [
+    ("Claudia", "noviembre de 2026", "¡Tan bonito y perfecto como en las fotos! Una anfitriona increíblemente amable y atenta. Volveré sin duda."),
     ("Maria Carolina", "octubre de 2026", "Dayana es una excelente anfitriona, muy atenta y amigable. El inmueble impecable y maravilloso para estar con niños. La zona muy linda, con servicios y entretenimiento bastante cerca. Volvería nuevamente."),
     ("Faine", "septiembre de 2026", "Dayana es una excelente anfitriona, muy atenta a nuestras necesidades. Llegamos tarde y tenía todo previsto para recibirnos. Segunda vez que me hospedo y repetiría sin dudarlo."),
     ("Carlos Guillermo", "julio de 2026", "El lugar está como nuevo y la decoración le da su toque hogareño. Queda en Pampatar, con muchos restaurantes y cosas por hacer en la zona. 100 % recomendable."),
@@ -611,7 +612,7 @@ def page_home(posts):
 <section class="section">
   <div class="container">
     <div class="section-head"><div><span class="eyebrow">Opiniones</span><h2>Lo que dicen nuestros huéspedes</h2></div>
-      <div class="score"><span class="big">{SITE['rating']}</span><span>Superanfitriona · {SITE['reviews']} evaluaciones<br>Entre el 1 % de alojamientos mejor valorados</span></div></div>
+      <div class="score"><span class="big">{SITE['rating']}</span><span>Superanfitriona · {SITE['reviews']} evaluaciones<br>Entre el 5 % de alojamientos que más gustan</span></div></div>
     <div class="reviews">{reviews}</div>
     <p style="margin-top:20px"><a href="{book_url()}" target="_blank" rel="noopener">Leer todas las opiniones en Airbnb →</a></p>
   </div>
@@ -704,7 +705,7 @@ def page_apartment():
 <!-- 3. Opiniones, junto al botón de reservar -->
 <section class="section alt">
   <div class="container">
-    <div class="section-head"><div><span class="eyebrow">Opiniones</span><h2>{SITE['rating']} de 5 en {SITE['reviews']} evaluaciones</h2><p>Superanfitriona en Airbnb y entre el 1 % de alojamientos mejor valorados.</p></div>
+    <div class="section-head"><div><span class="eyebrow">Opiniones</span><h2>{SITE['rating']} de 5 en {SITE['reviews']} evaluaciones</h2><p>Superanfitriona en Airbnb y entre el 5 % de alojamientos que más gustan.</p></div>
       <a class="btn btn-primary" href="{book_url()}" target="_blank" rel="noopener">Reservar en Airbnb</a></div>
     <div class="reviews">{review_cards(REVIEWS)}</div>
     <p style="margin-top:20px"><a href="{book_url()}" target="_blank" rel="noopener">Leer todas las opiniones en Airbnb</a></p>
