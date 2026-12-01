@@ -41,6 +41,7 @@ SITE = {
     "google_ads": "AW-18531354800",                         # etiqueta de Google Ads
     "ads_conversion": "AW-18531354800/nPtACKDYg6YdELCRuIRF",  # conversión de Google Ads: se envía al pulsar "Reservar en Airbnb"                  # ID de medición de Google Analytics 4, ej. "G-ABC123XYZ9"
     "clarity": "z6xvqqrfw7",    # ID del proyecto de Microsoft Clarity (grabaciones anónimas y mapas de calor). Vacío = desactivado
+    "indexnow_key": "f753030ade1c1bf81ded30d2ea89c836",  # clave de IndexNow: avisa al instante a Bing (y ChatGPT, Yandex…) de las páginas nuevas
     "google_verification": "",  # código de verificación de Google Search Console (etiqueta HTML, solo el valor de content)
 }
 ROOT = Path(__file__).parent
@@ -1094,6 +1095,8 @@ def main():
         return "".join(f"<image:image><image:loc>{SITE['url']}/fotos/{n}.webp</image:loc></image:image>" for n in pg.images)
     urls = "".join(f"<url><loc>{SITE['url']}/{pg.path}</loc><lastmod>{today}</lastmod>{img_tags(pg)}</url>" for pg in pages)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">{urls}</urlset>\n')
+    if SITE.get("indexnow_key"):
+        write(f'{SITE["indexnow_key"]}.txt', SITE["indexnow_key"])
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE['url']}/sitemap.xml\n")
     # caché del navegador para fotos, tipografías y estilos (las visitas que vuelven cargan más rápido)
     write("_headers", "/fotos/*\n  Cache-Control: public, max-age=2592000\n"

@@ -38,3 +38,12 @@
 O, más fácil: pídele a Claude el artículo de la semana y él te devuelve la web ya generada.
 
 El generador crea automáticamente la página del artículo, lo añade al blog, a su categoría, a la portada, al mapa del sitio (`sitemap.xml`) y al feed (`feed.xml`).
+
+## Avisar a Bing al instante (IndexNow)
+
+La web tiene una clave de IndexNow (`f753030ade1c1bf81ded30d2ea89c836`), publicada en `https://downtownlifevipmargarita.com/f753030ade1c1bf81ded30d2ea89c836.txt`.
+Cada vez que publiques un artículo, abre en el navegador esta dirección cambiando la URL del final:
+
+`https://api.indexnow.org/indexnow?key=f753030ade1c1bf81ded30d2ea89c836&url=https://downtownlifevipmargarita.com/blog/SLUG/`
+
+Bing (y con él ChatGPT y Copilot) lo rastrea en minutos en vez de días.
