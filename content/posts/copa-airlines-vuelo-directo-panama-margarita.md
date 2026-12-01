@@ -1,18 +1,19 @@
 ---
 title: "¡Margarita se conecta con el mundo! Copa Airlines vuela directo desde Panamá"
-seo_title: Vuelo Copa Panamá–Porlamar (Margarita): horarios y precios
+seo_title: Qué días vuela Copa a Margarita: martes, jueves y domingo
 slug: copa-airlines-vuelo-directo-panama-margarita
-description: Copa vuela directo de Panamá a Porlamar, Isla de Margarita, desde el 26 de noviembre de 2026: días, horarios, precios, cuánto dura y cómo llegar a Pampatar.
+description: Copa vuela de Panamá a Porlamar (Isla de Margarita) martes, jueves y domingo desde el 26 de noviembre de 2026. Horarios, precios y cuánto dura.
 category: como-llegar
-keywords: Copa Airlines Margarita, vuelo Panamá Margarita, vuelo Panamá Porlamar, vuelo directo Panamá Porlamar, Copa Porlamar, precio vuelo Panamá Margarita, horario vuelo Copa Margarita, vuelos a Isla de Margarita, cómo llegar a Margarita, aeropuerto Santiago Mariño
+keywords: qué días vuela Copa a Margarita, qué días vuela Copa a Porlamar, Copa Airlines Margarita, vuelo Panamá Margarita, vuelo Panamá Porlamar, vuelo directo Panamá Porlamar, Copa Porlamar, precio vuelo Panamá Margarita, horario vuelo Copa Margarita, vuelos a Isla de Margarita, cómo llegar a Margarita, aeropuerto Santiago Mariño
 date: 2026-10-31
+updated: 2026-12-01
 order: 0
 cover: playa-manzanillo-margarita
 cover_alt: Bahía de Manzanillo con barcas de pescadores, norte de Isla de Margarita
 draft: no
 ---
 
-¡Qué chévere esta noticia! **A partir del 26 de noviembre de 2026, Copa Airlines vuela directo de Panamá a Porlamar, en Isla de Margarita.** Son tres vuelos por semana, los martes, jueves y domingos, y los boletos ya se pueden comprar en copaair.com.
+¡Qué chévere esta noticia! **Desde el 26 de noviembre de 2026, Copa Airlines vuela directo de Panamá a Porlamar, en Isla de Margarita.** Son tres vuelos por semana, los martes, jueves y domingos, y los boletos ya se pueden comprar en copaair.com.
 
 Para la isla esto es mucho más que un vuelo nuevo. Es una puerta abierta al mundo. Durante años, venir a Margarita desde fuera de Venezuela casi siempre significaba pasar por Caracas y después tomar otro avión o el ferry. Ahora, con una sola parada en Panamá, puedes estar en la isla el mismo día desde un montón de ciudades de América.
 
@@ -30,7 +31,7 @@ Me emociona pensar en todo lo que puede traer:
 
 ![Playa con palapas y mar turquesa en Isla de Margarita](fotos/playa-con-palapas-mar-turquesa-margarita.webp)
 
-## Horarios del vuelo Copa Panamá–Margarita
+## Qué días y a qué hora vuela Copa a Margarita
 
 | Vuelo | Ruta | Días | Sale | Llega |
 |---|---|---|---|---|

@@ -1,19 +1,20 @@
 ---
 title: "Margarita Island opens up to the world: Copa Airlines now flies direct from Panama"
-seo_title: Copa Panama to Margarita Island (Porlamar): schedule and fares
+seo_title: Copa to Margarita Island: Days, Schedule and Fares (2026)
 slug: copa-airlines-direct-flight-panama-margarita-island
 translation: copa-airlines-vuelo-directo-panama-margarita
 description: Copa Airlines flies direct from Panama City to Porlamar, Margarita Island, from November 26, 2026: schedule, fares, flight time and how to get to Pampatar.
 category: como-llegar
 keywords: Copa Airlines Margarita Island, Panama to Margarita Island flight, Panama to Porlamar flight, Copa Porlamar, PTY to PMV, direct flight to Margarita Island, how to get to Margarita Island, flights to Venezuela, Santiago Mariño airport
 date: 2026-10-31
+updated: 2026-12-01
 order: 0
 cover: playa-manzanillo-margarita
 cover_alt: Manzanillo bay with fishing boats, north of Margarita Island
 draft: no
 ---
 
-What wonderful news! **Starting November 26, 2026, Copa Airlines flies direct from Panama City to Porlamar, on Margarita Island, Venezuela.** There are three flights a week, on Tuesdays, Thursdays and Sundays, and tickets are already on sale at copaair.com.
+What wonderful news! **Since November 26, 2026, Copa Airlines has flown direct from Panama City to Porlamar, on Margarita Island, Venezuela.** There are three flights a week, on Tuesdays, Thursdays and Sundays, and tickets are already on sale at copaair.com.
 
 For the island, this is much more than a new route. It is a door opening to the world. For years, getting to Margarita from abroad almost always meant flying into Caracas and then catching a domestic flight or the ferry. Now, with a single stop in Panama, you can reach the island the same day from dozens of cities across the Americas.
 
@@ -31,7 +32,7 @@ Here is what I hope it brings:
 
 ![Beach with palm-thatched umbrellas and turquoise sea on Margarita Island](fotos/playa-con-palapas-mar-turquesa-margarita.webp)
 
-## Copa Panama–Margarita Island flight schedule
+## What days does Copa fly to Margarita Island?
 
 | Flight | Route | Days | Departs | Arrives |
 |---|---|---|---|---|
