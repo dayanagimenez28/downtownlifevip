@@ -279,7 +279,11 @@
         note.textContent = f.getAttribute('data-err'); note.classList.add('is-error'); (ci.value ? co : ci).focus(); return;
       }
       var url = f.getAttribute('data-airbnb') + '?check_in=' + ci.value + '&check_out=' + co.value + '&adults=' + f.elements.adults.value;
-      window.open(url, '_blank', 'noopener');
+      var w = window.open(url, '_blank', 'noopener');
+      if (!w) {  // si el navegador bloquea la ventana nueva, dejamos el enlace a mano
+        note.classList.remove('is-error');
+        note.innerHTML = '<a href="' + url + '" target="_blank" rel="noopener"><strong>' + (document.documentElement.lang === 'en' ? 'Open Airbnb with your dates →' : 'Abrir Airbnb con tus fechas →') + '</strong></a>';
+      }
       var where = f.getAttribute('data-where');
       if (window.gtag) window.gtag('event', 'click_reservar', { pagina: location.pathname, buscador: where, link_url: url, transport_type: 'beacon' });
       if (window.fbq) window.fbq('track', 'Lead', { content_name: 'Buscador de fechas', content_category: location.pathname });
