@@ -606,8 +606,10 @@ def page_home(posts):
     <span class="rating">{icon('star')} {SITE['rating']} · {SITE['reviews']} evaluaciones en Airbnb</span>
     <h1>Tu apartamento frente al mar en Pampatar</h1>
     <p class="lead"><span class="lead-main">Moderno, totalmente equipado y con balcón al Caribe.</span><span class="lead-sub">Justo enfrente del club de playa Downtownbeach, para hasta 5 viajeros.</span></p>
-    {date_picker('inicio')}
-    <div class="hero-actions"><a class="hero-link" href="{p.u('apartamento/')}">Ver el apartamento y las fotos →</a></div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{book_url()}" target="_blank" rel="noopener">Ver disponibilidad</a>
+      <a class="btn btn-outline" href="{p.u('apartamento/')}">Ver el apartamento</a>
+    </div>
   </div></div>
 </section>
 <div class="container"><ul class="facts">{facts}</ul></div>
