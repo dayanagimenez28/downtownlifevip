@@ -258,3 +258,31 @@
     if (window.fbq) window.fbq('track', 'Contact', { content_category: location.pathname });
   }, true);
 })();
+
+// Buscador de fechas: abre Airbnb con las fechas y viajeros ya puestos (mínimo 3 noches).
+(function () {
+  function iso(d) { return d.toISOString().slice(0, 10); }
+  function add(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
+  Array.prototype.forEach.call(document.querySelectorAll('form.date-picker'), function (f) {
+    var ci = f.elements.check_in, co = f.elements.check_out, note = f.querySelector('.dp-note'), base = note.textContent;
+    var today = new Date(); today.setHours(12, 0, 0, 0);
+    ci.min = iso(today); co.min = iso(add(today, 3));
+    ci.addEventListener('change', function () {
+      if (!ci.value) return;
+      var m = add(new Date(ci.value + 'T12:00:00'), 3); co.min = iso(m);
+      if (!co.value || co.value < co.min) co.value = iso(m);
+      note.classList.remove('is-error'); note.textContent = base;
+    });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!ci.value || !co.value || co.value < iso(add(new Date(ci.value + 'T12:00:00'), 3))) {
+        note.textContent = f.getAttribute('data-err'); note.classList.add('is-error'); (ci.value ? co : ci).focus(); return;
+      }
+      var url = f.getAttribute('data-airbnb') + '?check_in=' + ci.value + '&check_out=' + co.value + '&adults=' + f.elements.adults.value;
+      window.open(url, '_blank', 'noopener');
+      var where = f.getAttribute('data-where');
+      if (window.gtag) window.gtag('event', 'click_reservar', { pagina: location.pathname, buscador: where, link_url: url, transport_type: 'beacon' });
+      if (window.fbq) window.fbq('track', 'Lead', { content_name: 'Buscador de fechas', content_category: location.pathname });
+    });
+  });
+})();

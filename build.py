@@ -206,6 +206,26 @@ def wa_card(title="¿Tienes alguna pregunta?", text="Escríbenos por WhatsApp y 
 def book_url():
     return SITE["airbnb"]
 
+def date_picker(where, lang="es", dark=False):
+    """Buscador de fechas: abre el anuncio de Airbnb con llegada, salida y viajeros ya puestos.
+    El precio solo se ve en Airbnb; aquí no se muestra ninguno."""
+    en = lang == "en"
+    L = {"in": "Check-in" if en else "Llegada", "out": "Check-out" if en else "Salida",
+         "g": "Guests" if en else "Viajeros", "b": "See dates and price on Airbnb" if en else "Ver precio para mis fechas",
+         "n": ("Minimum 3 nights. The final price, with everything included, is shown on Airbnb before you pay." if en
+               else "Mínimo 3 noches. El precio final, con todo incluido, lo ves en Airbnb antes de pagar."),
+         "err": "Choose your dates (minimum 3 nights)." if en else "Elige tus fechas (mínimo 3 noches)."}
+    opts = "".join(f'<option value="{i}"{" selected" if i == 2 else ""}>{i}</option>' for i in range(1, 6))
+    return f"""<form class="date-picker{' is-dark' if dark else ''}" data-airbnb="{book_url()}" data-where="{where}" data-err="{L['err']}" novalidate>
+  <div class="dp-fields">
+    <label class="dp-f"><span>{L['in']}</span><input type="date" name="check_in" required></label>
+    <label class="dp-f"><span>{L['out']}</span><input type="date" name="check_out" required></label>
+    <label class="dp-f dp-g"><span>{L['g']}</span><select name="adults">{opts}</select></label>
+  </div>
+  <button class="btn btn-sun dp-btn" type="submit">{L['b']}</button>
+  <p class="dp-note" role="status">{L['n']}</p>
+</form>"""
+
 def tracking_on():
     return bool(SITE.get("meta_pixel") or SITE.get("ga4") or SITE.get("google_ads") or SITE.get("clarity"))
 
@@ -586,10 +606,8 @@ def page_home(posts):
     <span class="rating">{icon('star')} {SITE['rating']} · {SITE['reviews']} evaluaciones en Airbnb</span>
     <h1>Tu apartamento frente al mar en Pampatar</h1>
     <p class="lead"><span class="lead-main">Moderno, totalmente equipado y con balcón al Caribe.</span><span class="lead-sub">Justo enfrente del club de playa Downtownbeach, para hasta 5 viajeros.</span></p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="{book_url()}" target="_blank" rel="noopener">Ver disponibilidad</a>
-      <a class="btn btn-outline" href="{p.u('apartamento/')}">Ver el apartamento</a>
-    </div>
+    {date_picker('inicio')}
+    <div class="hero-actions"><a class="hero-link" href="{p.u('apartamento/')}">Ver el apartamento y las fotos →</a></div>
   </div></div>
 </section>
 <div class="container"><ul class="facts">{facts}</ul></div>
@@ -694,7 +712,7 @@ def page_apartment():
           <tr><th>Descuentos</th><td>10 % semanal y 10 % mensual</td></tr>
           <tr><th>Cancelación</th><td>Semiestricta: reembolso completo hasta 30 días antes. <a href="#normas">Ver detalles</a></td></tr>
         </table>
-        <a class="btn btn-primary" href="{book_url()}" target="_blank" rel="noopener" style="width:100%">Ver fechas libres en Airbnb</a>
+        {date_picker('apartamento')}
         {wa_btn}
         <p class="small-note" style="margin-top:12px">Pago seguro a través de Airbnb, protegido por AirCover para huéspedes.</p>
       </div>
@@ -919,7 +937,7 @@ def page_post(post, posts, pair=None):
       {toc}
       <div class="prose">{body_html}</div>
       {share_block(p, post, lang)}
-      <div class="cta-inline"><div><strong>{T['cta_t']}</strong><p>{T['cta_p']}</p></div><a class="btn btn-sun" href="{book_url()}" target="_blank" rel="noopener">{T['cta_b']}</a></div>
+      <div class="cta-inline cta-dates"><div><strong>{T['cta_t']}</strong><p>{T['cta_p']}</p></div>{date_picker('articulo', lang)}</div>
       <div class="author"><span class="avatar" aria-hidden="true">D</span><p>{T['author']}</p></div>
     </div>
     <aside class="sidebar">

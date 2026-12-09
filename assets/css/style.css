@@ -542,3 +542,22 @@ a:hover{color:var(--brand-dark)}
 .hero .rating{margin-bottom:14px}
 .hero p.lead{margin-top:16px}
 .hero-actions{margin-top:22px}
+
+/* Buscador de fechas -> Airbnb */
+.date-picker{background:#fff;color:var(--ink);border-radius:10px;padding:14px;box-shadow:0 10px 30px rgba(8,20,28,.18);margin:6px 0 14px;max-width:560px}
+.dp-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 92px;gap:8px}
+.dp-f{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:#fff}
+.dp-f span{font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.dp-f input,.dp-f select{border:0;padding:2px 0;font:500 .98rem var(--sans);color:var(--ink);background:transparent;width:100%;min-width:0}
+.dp-f input:focus,.dp-f select:focus{outline:none}
+.dp-f:focus-within{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand-tint)}
+.dp-btn{width:100%;margin-top:10px;font-weight:600}
+.dp-note{font-size:.8rem;color:var(--muted);margin:8px 2px 0;line-height:1.4}
+.dp-note.is-error{color:#B42318;font-weight:600}
+.hero-link{color:#fff;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.book-card .date-picker{box-shadow:none;padding:0;margin:0 0 4px}
+.cta-dates{flex-direction:column;align-items:stretch}
+.cta-dates .date-picker{box-shadow:none;border:1px solid var(--line);max-width:none;margin:12px 0 0}
+@media (max-width:520px){.dp-fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dp-g{grid-column:1/-1}}
+.date-picker{width:100%;min-width:0}.cta-dates>div{min-width:0}.dp-f input{min-width:0;max-width:100%}
+@media (max-width:520px){.dp-f{padding:6px 8px}.dp-f input{font-size:.88rem}}
