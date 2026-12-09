@@ -1,17 +1,18 @@
 ---
-title: Ferry a Margarita: cómo cruzar desde Puerto La Cruz, Cumaná o La Guaira
+title: Ferry a Margarita: cómo cruzar desde Puerto La Cruz o Cumaná
 seo_title: Ferry Puerto La Cruz–Margarita 2026: precios y cuánto dura
 slug: ferry-a-margarita
-description: Precios del ferry a Margarita desde 24 $, cuánto dura el cruce y cómo comprar el boleto. Salidas desde Puerto La Cruz, Cumaná y La Guaira, con o sin carro.
+description: Precios del ferry a Margarita desde 24 $, cuánto dura el cruce y cómo comprar el boleto. Salidas desde Puerto La Cruz y Cumaná, con o sin carro.
 category: como-llegar
 keywords: ferry a Margarita, ferry Puerto La Cruz Margarita, ferry La Guaira Margarita, Conferry, Gran Cacique, Navibus, precio ferry Margarita, ferry Margarita con carro, Punta de Piedras
 date: 2026-10-18
+updated: 2026-12-01
 order: 10
 cover: atardecer-mar-caribe-isla-margarita
 cover_alt: Puesta de sol sobre el mar Caribe entre palmeras en Isla de Margarita
 ---
 
-Para ir a Margarita en ferry tienes tres puntos de salida: **Puerto La Cruz**, la ruta más habitual, **Cumaná**, con el cruce más corto, y **La Guaira**, la más cómoda si vienes de Caracas pero también la más larga. Todos los ferris llegan al puerto de **Punta de Piedras**, en el oeste de la isla. El pasaje de un adulto suele costar **entre 24 y 32 dólares por trayecto**, y puedes llevar tu carro.
+Para ir a Margarita en ferry tienes dos puntos de salida: **Puerto La Cruz**, la ruta más habitual, y **Cumaná**, con el cruce más corto. El ferry desde **La Guaira** está suspendido desde enero de 2025. Todos los ferris llegan al puerto de **Punta de Piedras**, en el oeste de la isla. El pasaje de un adulto suele costar **entre 24 y 32 dólares por trayecto**, y puedes llevar tu carro.
 
 Soy margariteña y he cruzado en ferry muchas veces. Por eso quería escribirte la guía que me habría gustado tener: clara, práctica y con todo lo que de verdad necesitas saber antes de llegar al muelle.
 
@@ -22,14 +23,16 @@ Para mucha gente en Venezuela, el ferry es parte del viaje a Margarita: el carro
 | Salida | Navieras | Duración aproximada | Ideal si vienes de |
 |---|---|---|---|
 | Puerto La Cruz | Conferry, Gran Cacique, Navibus | De 2 a 5 horas, según el barco | Caracas, Valencia, Maracay, Barcelona |
-| Cumaná | Gran Cacique | El cruce más corto | El oriente del país |
-| La Guaira | Gran Cacique y otras navieras | De 7 a 8 horas | Caracas y el centro, sin manejar al oriente |
+| Cumaná | Gran Cacique (pasajeros), Naviarca (con carro) | El cruce más corto | El oriente del país |
+| La Guaira | Suspendido desde enero de 2025 | — | — |
 
 **Puerto La Cruz** es la salida que usa la mayoría de la gente: tiene más navieras y más horarios. Los barcos rápidos tardan bastante menos que los ferris grandes, que son los que llevan más carros.
 
 **Cumaná** tiene el trayecto por mar más corto, pero si vienes del centro del país te toca manejar más horas para llegar al puerto.
 
-**La Guaira** te ahorra el viaje por carretera al oriente, aunque son unas 7 u 8 horas de mar. Hay salidas por la mañana y al mediodía según la temporada.
+**La Guaira** tenía un ferry semanal de unas 8 horas, pero la ruta está suspendida desde enero de 2025 y el barco que la hacía ahora sale desde Puerto La Cruz con Conferry. Te cuento qué pasó y cómo llegar hoy desde Caracas en [el ferry de La Guaira a Margarita](../ferry-la-guaira-margarita/).
+
+Tengo una guía para cada naviera y salida: [Conferry](../conferry-puerto-la-cruz-margarita/), [Navibus](../navibus-puerto-la-cruz-margarita/) y [el ferry desde Cumaná](../ferry-cumana-margarita/), con precios y horarios al día.
 
 ## Cuánto cuesta el ferry a Margarita
 
@@ -39,16 +42,15 @@ Los precios cambian con la temporada y se calculan en dólares a la tasa oficial
 - **Niños de 2 a 12 años, adultos mayores y personas con discapacidad:** en Conferry, 15 dólares.
 - **Clase VIP:** en Conferry, 75 dólares.
 - **Carro estándar:** en Conferry, 130 dólares. Una camioneta pick-up, 180 dólares, y una moto, 80 dólares.
-- **La Guaira – Margarita:** alrededor de 85 dólares por persona, según la agencia.
+- **Cumaná – Margarita, en Gran Cacique:** 26 dólares en clase turística y 32 en VIP (diciembre de 2026).
 
-Ojo con dos detalles. Las **tasas portuarias** no suelen ir incluidas en el pasaje y se pagan en el muelle. Además, Conferry no vende boletos solo de ida hacia la isla: los vende **de ida y vuelta**, o solo de salida desde Margarita.
+Ojo con un detalle: las **tasas portuarias** no suelen ir incluidas en el pasaje y se pagan en el muelle.
 
 ## Cómo comprar el boleto
 
-- **Conferry:** en su página web oficial, donde puedes reservar y pagar.
-- **Gran Cacique:** en su web, grancacique.com.ve, o por WhatsApp.
-- **Navibus:** por WhatsApp, de lunes a viernes en horario de oficina.
-- **La Guaira:** a través de agencias de viaje que trabajan con las navieras de esa ruta.
+- **Conferry:** en su web, conferry.online, o en taquilla. Te lo explico en [la guía de Conferry](../conferry-puerto-la-cruz-margarita/).
+- **Gran Cacique:** en su web, grancacique.com.ve, por WhatsApp o por Telegram.
+- **Navibus:** por WhatsApp, de lunes a viernes en horario de oficina. Tienes sus horarios del mes en [la guía de Navibus](../navibus-puerto-la-cruz-margarita/).
 
 Mi consejo: **compra con tiempo**, sobre todo en Carnaval, Semana Santa, agosto y diciembre. En esas fechas los cupos para carros se agotan rapidísimo, y los itinerarios pueden cambiar de una semana a otra.
 
@@ -87,7 +89,7 @@ La guía del INSAI tiene una vigencia corta, así que no la saques con demasiada
 
 | | Ferry | Avión |
 |---|---|---|
-| Duración | De 2 a 8 horas según la salida | Alrededor de una hora desde Caracas |
+| Duración | De 2 a 5 horas según la salida | Alrededor de una hora desde Caracas |
 | Llevar el carro | Sí | No |
 | Equipaje | Más flexible | Según la tarifa de la aerolínea |
 | Precio | Más económico por persona | Suele ser más caro |
@@ -125,7 +127,7 @@ Entre 2 y 5 horas, según el barco. Los ferris rápidos tardan menos y los grand
 
 ### ¿Hay ferry de La Guaira a Margarita?
 
-Sí. El viaje dura entre 7 y 8 horas y cuesta alrededor de 85 dólares por persona. Es la opción más cómoda si sales desde Caracas y no quieres manejar hasta el oriente.
+No, la ruta está suspendida desde enero de 2025. Desde Caracas puedes volar a Porlamar o manejar hasta Puerto La Cruz o Cumaná y cruzar desde ahí.
 
 ### ¿A qué puerto llega el ferry en Margarita?
 
