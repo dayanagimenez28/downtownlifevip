@@ -5,7 +5,7 @@ slug: ferry-la-guaira-margarita
 description: El ferry de La Guaira a Margarita no está operando en diciembre de 2026. Te cuento qué pasó con el Paraguaná I y cómo llegar hoy a la isla desde Caracas.
 category: como-llegar
 keywords: ferry La Guaira Margarita, ferry La Guaira Margarita 2026, ferry de La Guaira a Margarita, ferry Caracas Margarita, Naviera Paraguaná, Paraguaná I, cuánto dura el ferry de La Guaira a Margarita, cómo ir de Caracas a Margarita
-date: 2026-12-01
+date: 2026-12-09
 order: 0
 cover: vista-panoramica-pampatar
 cover_alt: Vista panorámica de la bahía de Pampatar, en Isla de Margarita

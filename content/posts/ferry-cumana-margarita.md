@@ -5,7 +5,7 @@ slug: ferry-cumana-margarita
 description: Cómo cruzar de Cumaná a Margarita en 2026: precios de Gran Cacique (adulto desde 26 $), descuentos, cómo comprar el boleto y qué hacer si vas en carro.
 category: como-llegar
 keywords: ferry Cumaná Margarita, ferry de Cumaná a Margarita, ferry Cumaná Punta de Piedras, Gran Cacique Cumaná, Gran Cacique tarifas, Naviarca, Naviarca Cumaná, precio ferry Cumaná Margarita 2026, cuánto dura el ferry de Cumaná a Margarita
-date: 2026-12-01
+date: 2026-12-09
 order: 0
 cover: peninsula-de-macanao
 cover_alt: Costa de la península de Macanao, en el oeste de Isla de Margarita

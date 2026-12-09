@@ -5,7 +5,7 @@ slug: navibus-puerto-la-cruz-margarita
 description: Horarios de Navibus en diciembre de 2026 entre Puerto La Cruz y Punta de Piedras, precios de referencia, cómo comprar por WhatsApp y cómo viajar con mascota.
 category: como-llegar
 keywords: Navibus, Navibus horarios, Navibus tarifas, Navibus Puerto La Cruz, Navibus Margarita, Navibus diciembre 2026, horario de salida de Navibus, La Caranta, La Restinga, ferry Puerto La Cruz Margarita
-date: 2026-12-01
+date: 2026-12-09
 order: 0
 cover: vista-aerea-playa-pampatar-isla-margarita
 cover_alt: Vista aérea del mar y la playa de Pampatar, en Isla de Margarita
