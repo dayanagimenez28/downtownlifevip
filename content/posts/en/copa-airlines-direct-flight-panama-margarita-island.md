@@ -16,6 +16,8 @@ draft: no
 
 What wonderful news! **Since November 26, 2026, Copa Airlines has flown direct from Panama City to Porlamar, on Margarita Island, Venezuela.** There are three flights a week, on Tuesdays, Thursdays and Sundays, and tickets are already on sale at copaair.com.
 
+<div class="aviso-boletos" role="note"><p><strong>Please note: this page is a travel guide and does not sell tickets.</strong> Copa tickets are sold directly by the airline, at <a href="https://www.copaair.com/" target="_blank" rel="noopener">copaair.com</a> or in the Copa app.</p></div>
+
 For the island, this is much more than a new route. It is a door opening to the world. For years, getting to Margarita from abroad almost always meant flying into Caracas and then catching a domestic flight or the ferry. Now, with a single stop in Panama, you can reach the island the same day from dozens of cities across the Americas.
 
 The timing matters too. After the June earthquakes, Venezuela went through some difficult months. Maiquetía, the main airport near Caracas, had no commercial flights for more than two months and only reopened in September, still using temporary terminals. That is why a direct international link that doesn't depend on a single airport is such good news for Margarita and for everyone who wants to visit.

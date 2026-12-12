@@ -16,6 +16,8 @@ draft: no
 
 **Hoy no hay ferry de La Guaira a Margarita.** La ruta la hacía el ferry **Paraguaná I**, que dejó de navegar desde La Guaira en enero de 2025 por un mantenimiento mayor. Cuando volvió al agua, en junio de 2026, lo hizo en la ruta **Puerto La Cruz – Margarita**, con Conferry. Si sales de Caracas, tus opciones ahora son **volar a Porlamar** o **manejar hasta Puerto La Cruz o Cumaná y cruzar en ferry** desde ahí.
 
+<div class="aviso-boletos" role="note"><p><strong>Ojo: esta página es una guía de viaje y no vende boletos.</strong> Si vas a cruzar desde Puerto La Cruz o Cumaná, el pasaje se compra directamente con la naviera; más abajo tienes la guía de cada naviera, con sus contactos.</p></div>
+
 Sé que mucha gente busca este ferry porque era comodísimo para quien vive en Caracas o en el centro del país, así que aquí te cuento qué pasó y cuál es la mejor forma de llegar hoy.
 
 ## Qué pasó con el ferry de La Guaira

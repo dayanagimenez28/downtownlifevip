@@ -15,6 +15,8 @@ draft: no
 
 ¡Qué chévere esta noticia! **Desde el 26 de noviembre de 2026, Copa Airlines vuela directo de Panamá a Porlamar, en Isla de Margarita.** Son tres vuelos por semana, los martes, jueves y domingos, y los boletos ya se pueden comprar en copaair.com.
 
+<div class="aviso-boletos" role="note"><p><strong>Ojo: esta página es una guía de viaje y no vende boletos.</strong> Los boletos de Copa se compran directamente con la aerolínea, en <a href="https://www.copaair.com/" target="_blank" rel="noopener">copaair.com</a> o en la app de Copa.</p></div>
+
 Para la isla esto es mucho más que un vuelo nuevo. Es una puerta abierta al mundo. Durante años, venir a Margarita desde fuera de Venezuela casi siempre significaba pasar por Caracas y después tomar otro avión o el ferry. Ahora, con una sola parada en Panamá, puedes estar en la isla el mismo día desde un montón de ciudades de América.
 
 Y llega en un momento muy especial. Después de los terremotos de junio, Venezuela pasó unos meses difíciles. El aeropuerto de Maiquetía estuvo más de dos meses sin vuelos comerciales y volvió a recibirlos en septiembre, todavía en terminales temporales. Por eso, que Margarita tenga su propia conexión directa con el exterior, sin depender de un solo aeropuerto, es una muy buena noticia para la isla y para todos los que quieren venir.
