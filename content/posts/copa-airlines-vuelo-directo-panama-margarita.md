@@ -13,9 +13,9 @@ cover_alt: Bahía de Manzanillo con barcas de pescadores, norte de Isla de Marga
 draft: no
 ---
 
-¡Qué chévere esta noticia! **Desde el 26 de noviembre de 2026, Copa Airlines vuela directo de Panamá a Porlamar, en Isla de Margarita.** Son tres vuelos por semana, los martes, jueves y domingos, y los boletos ya se pueden comprar en copaair.com.
+¡Qué chévere esta noticia! **Desde el 26 de noviembre de 2026, Copa Airlines vuela directo de Panamá a Porlamar, en Isla de Margarita.** Son tres vuelos por semana, los martes, jueves y domingos, y los boletos ya se pueden comprar en la web de Copa (copaair.com).
 
-<div class="aviso-boletos" role="note"><p><strong>Ojo: esta página es una guía de viaje y no vende boletos.</strong> Los boletos de Copa se compran directamente con la aerolínea, en <a href="https://www.copaair.com/" target="_blank" rel="noopener">copaair.com</a> o en la app de Copa.</p></div>
+<p class="aviso-boletos">Esta guía no vende boletos: los de Copa se compran en <a href="https://www.copaair.com/es/vuelos" target="_blank" rel="noopener">la web de Copa</a> o en su app. Pero si vienes a Margarita y buscas dónde quedarte, <a href="https://wa.me/qr/YEER4SHRSWEZF1" target="_blank" rel="noopener">escríbenos por WhatsApp</a> y te ayudamos 😊</p>
 
 Para la isla esto es mucho más que un vuelo nuevo. Es una puerta abierta al mundo. Durante años, venir a Margarita desde fuera de Venezuela casi siempre significaba pasar por Caracas y después tomar otro avión o el ferry. Ahora, con una sola parada en Panamá, puedes estar en la isla el mismo día desde un montón de ciudades de América.
 

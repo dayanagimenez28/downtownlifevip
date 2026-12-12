@@ -14,7 +14,7 @@ cover_alt: Puesta de sol sobre el mar Caribe entre palmeras en Isla de Margarita
 
 Para ir a Margarita en ferry tienes dos puntos de salida: **Puerto La Cruz**, la ruta más habitual, y **Cumaná**, con el cruce más corto. El ferry desde **La Guaira** está suspendido desde enero de 2025. Todos los ferris llegan al puerto de **Punta de Piedras**, en el oeste de la isla. El pasaje de un adulto suele costar **entre 24 y 32 dólares por trayecto**, y puedes llevar tu carro.
 
-<div class="aviso-boletos" role="note"><p><strong>Ojo: esta página es una guía de viaje y no vende boletos.</strong> Para comprar tu pasaje, escríbele directamente a la naviera: Conferry (<a href="https://www.conferry.online/" target="_blank" rel="noopener">conferry.online</a> o WhatsApp 0412-6260409), Navibus (WhatsApp 0412-2273946) o Gran Cacique, desde Cumaná (<a href="https://grancacique.com.ve/" target="_blank" rel="noopener">grancacique.com.ve</a> o WhatsApp +58 412-080-1540).</p></div>
+<p class="aviso-boletos">Esta guía no vende boletos: el pasaje se compra con cada naviera (Conferry, Navibus o Gran Cacique; más abajo te explico cómo comprar con cada una). Pero si vienes a Margarita y buscas dónde quedarte, <a href="https://wa.me/qr/YEER4SHRSWEZF1" target="_blank" rel="noopener">escríbenos por WhatsApp</a> y te ayudamos 😊</p>
 
 Soy margariteña y he cruzado en ferry muchas veces. Por eso quería escribirte la guía que me habría gustado tener: clara, práctica y con todo lo que de verdad necesitas saber antes de llegar al muelle.
 

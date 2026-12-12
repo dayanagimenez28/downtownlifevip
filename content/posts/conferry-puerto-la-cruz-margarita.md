@@ -16,7 +16,7 @@ draft: no
 
 **Conferry volvió a cruzar entre Puerto La Cruz y Margarita el 26 de junio de 2026** y en diciembre opera con normalidad, después de casi tres años parada, con el ferry **Paraguaná I**. El pasaje de un adulto cuesta **30 dólares**, el de niños, adultos mayores y personas con discapacidad **15 dólares**, y llevar un carro estándar **130 dólares**. Los boletos se compran en su web, **conferry.online**, o en las taquillas de los terminales.
 
-<div class="aviso-boletos" role="note"><p><strong>Ojo: esta página es una guía de viaje y no vende boletos.</strong> El boleto de Conferry se compra directamente con la naviera: en <a href="https://www.conferry.online/" target="_blank" rel="noopener">conferry.online</a>, por WhatsApp al 0412-6260409 o en sus taquillas.</p></div>
+<p class="aviso-boletos">Esta guía no vende boletos: el de Conferry se compra en <a href="https://www.conferry.online/" target="_blank" rel="noopener">conferry.online</a> o por WhatsApp al 0412-6260409. Pero si vienes a Margarita y buscas dónde quedarte, <a href="https://wa.me/qr/YEER4SHRSWEZF1" target="_blank" rel="noopener">escríbenos por WhatsApp</a> y te ayudamos 😊</p>
 
 Aquí te cuento todo lo que necesitas saber para viajar con Conferry: precios, cómo comprar y pagar, a qué hora llegar al muelle y qué esperar a bordo.
 
