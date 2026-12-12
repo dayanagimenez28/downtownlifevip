@@ -362,7 +362,9 @@ def layout(p, title, description, body, active="", schema=None, og_image="fotos/
       <li><a href="{p.u('privacidad/')}">Privacidad y cookies</a></li>
     </ul></div>"""
         rss = f'<link rel="alternate" type="application/rss+xml" title="Guía de Margarita" href="{p.u("feed.xml")}">'
-    wa_float = (f'<a class="wa-float" href="{wa_link()}" target="_blank" rel="noopener" aria-label="{T["wa_aria"]}">{WA_SVG}<span>{T["wa_float"]}</span></a>') if wa_link() else ''
+    is_post = "blog/" in p.path and p.path not in ("blog/", "en/blog/")
+    wa_label = ("Ask about the apartment" if en else "Pregunta por el apartamento") if is_post else T["wa_float"]
+    wa_float = (f'<a class="wa-float" href="{wa_link()}" target="_blank" rel="noopener" aria-label="{T["wa_aria"]}">{WA_SVG}<span>{wa_label}</span></a>') if wa_link() else ''
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -899,8 +901,8 @@ def page_post(post, posts, pair=None):
         "side_t": "Stay by the sea" if en else "Quédate frente al mar",
         "side_p": "2 bedrooms, a balcony over the Caribbean and a pool in Pampatar. Up to 5 guests." if en else "2 dormitorios, balcón al Caribe y piscina en Pampatar. Hasta 5 viajeros.",
         "side_b": "Book" if en else "Reservar",
-        "wa": (("Questions about your trip?", "Message us on WhatsApp and we will help you plan your days in Margarita.", "Message us on WhatsApp") if en
-               else ("¿Preguntas sobre tu viaje?", "Escríbenos por WhatsApp y te ayudamos a organizar tus días en Margarita.", "Escribir por WhatsApp")),
+        "wa": (("Questions about the apartment?", "Message us on WhatsApp about staying in Pampatar. We don't sell ferry or flight tickets.", "Ask about the apartment") if en
+               else ("¿Preguntas sobre el apartamento?", "Escríbenos por WhatsApp si quieres quedarte en Pampatar. Ojo: no vendemos boletos de ferry ni de avión.", "Preguntar por el apartamento")),
         "more_e": "Keep reading" if en else "Sigue leyendo",
         "more_h": "More ideas for your trip" if en else "Más ideas para tu viaje",
         "pair": "Lee este artículo en español" if en else "Read this article in English",

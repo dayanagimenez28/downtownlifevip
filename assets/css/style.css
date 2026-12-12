@@ -561,3 +561,7 @@ a:hover{color:var(--brand-dark)}
 @media (max-width:520px){.dp-fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dp-g{grid-column:1/-1}}
 .date-picker{width:100%;min-width:0}.cta-dates>div{min-width:0}.dp-f input{min-width:0;max-width:100%}
 @media (max-width:520px){.dp-f{padding:6px 8px}.dp-f input{font-size:.88rem}}
+
+/* Aviso: la web no vende boletos */
+.prose .aviso-boletos{margin:1.4em 0;padding:14px 18px;background:#FFF4E5;border-left:4px solid #E3922A;border-radius:0 var(--radius) var(--radius) 0;color:var(--ink);font-size:.97rem}
+.prose .aviso-boletos p{margin:0}

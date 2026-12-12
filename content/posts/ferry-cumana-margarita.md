@@ -16,6 +16,8 @@ draft: no
 
 Para cruzar de **Cumaná a Margarita** la opción principal es **Gran Cacique Express**, que sale desde el terminal de ferrys de El Salado, en Cumaná, y llega a **Punta de Piedras**. En diciembre de 2026 el pasaje de un adulto cuesta **26 dólares** en clase turística y **32 dólares** en VIP, y niños de 3 a 7 años, adultos mayores y personas con discapacidad pagan **13 dólares**. Es el cruce por mar más corto hasta la isla.
 
+<div class="aviso-boletos" role="note"><p><strong>Ojo: esta página es una guía de viaje y no vende boletos.</strong> El boleto de Gran Cacique se compra directamente con la naviera: en <a href="https://grancacique.com.ve/" target="_blank" rel="noopener">grancacique.com.ve</a>, por WhatsApp al +58 412-080-1540 o en la taquilla del terminal.</p></div>
+
 Aquí tienes los precios actualizados, cómo comprar el boleto y qué hacer si quieres cruzar con tu carro.
 
 ## Por qué cruzar desde Cumaná

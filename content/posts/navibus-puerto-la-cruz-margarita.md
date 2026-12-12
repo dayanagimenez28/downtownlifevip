@@ -16,6 +16,8 @@ draft: no
 
 **Navibus cruza entre Puerto La Cruz y Punta de Piedras casi todos los días**, con dos salidas diarias en cada sentido en diciembre de 2026: a las **3:00 de la tarde** y a las **11:50 de la noche**. Lleva pasajeros, carros y mascotas en sus ferris **La Caranta** y **La Restinga**, y los boletos se gestionan por **WhatsApp**.
 
+<div class="aviso-boletos" role="note"><p><strong>Ojo: esta página es una guía de viaje y no vende boletos.</strong> El boleto de Navibus se gestiona directamente con la naviera, por WhatsApp al 0412-2273946 (de lunes a viernes, de 9:00 a 5:00).</p></div>
+
 Te dejo el itinerario completo de diciembre, los precios de referencia y lo que tienes que saber para viajar con Navibus.
 
 ## Navibus: qué ruta hace
