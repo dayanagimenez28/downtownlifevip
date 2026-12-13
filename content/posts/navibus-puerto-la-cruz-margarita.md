@@ -16,7 +16,7 @@ draft: no
 
 **Navibus cruza entre Puerto La Cruz y Punta de Piedras casi todos los días**, con dos salidas diarias en cada sentido en diciembre de 2026: a las **3:00 de la tarde** y a las **11:50 de la noche**. Lleva pasajeros, carros y mascotas en sus ferris **La Caranta** y **La Restinga**, y los boletos se gestionan por **WhatsApp**.
 
-<p class="aviso-boletos">Esta guía no vende boletos: el de Navibus se pide por WhatsApp al 0412-2273946. Pero si vienes a Margarita y buscas dónde quedarte, <a href="https://wa.me/qr/YEER4SHRSWEZF1" target="_blank" rel="noopener">escríbenos por WhatsApp</a> y te ayudamos 😊</p>
+<p class="aviso-boletos">Esta guía no vende boletos: el de Navibus se pide por WhatsApp al <a class="wa-naviera" href="https://wa.me/584122273946" target="_blank" rel="noopener">0412-2273946</a>. Pero si vienes a Margarita y buscas dónde quedarte, <a href="https://wa.me/qr/YEER4SHRSWEZF1" target="_blank" rel="noopener">escríbenos por WhatsApp</a> y te ayudamos 😊</p>
 
 Te dejo el itinerario completo de diciembre, los precios de referencia y lo que tienes que saber para viajar con Navibus.
 
@@ -51,7 +51,7 @@ Los precios están en dólares y se pagan en bolívares a la tasa del BCV del d�
 
 ## Cómo comprar el boleto de Navibus
 
-Navibus vende por **WhatsApp**, en el **0412-2273946**. Ojo con el horario: por WhatsApp atienden **de lunes a viernes, de 9:00 a. m. a 5:00 p. m.**, así que si quieres viajar un fin de semana, reserva entre semana.
+Navibus vende por **WhatsApp**, en el **<a class="wa-naviera" href="https://wa.me/584122273946" target="_blank" rel="noopener">0412-2273946</a>**. Ojo con el horario: por WhatsApp atienden **de lunes a viernes, de 9:00 a. m. a 5:00 p. m.**, así que si quieres viajar un fin de semana, reserva entre semana.
 
 Cuando escribas, ten a mano:
 
@@ -59,6 +59,8 @@ Cuando escribas, ten a mano:
 - Cuántos adultos, niños y adultos mayores viajan.
 - Si llevas carro, el tipo de vehículo.
 - Si viajas con mascota.
+
+[[buscador]]
 
 ## Viajar con mascota en Navibus
 
