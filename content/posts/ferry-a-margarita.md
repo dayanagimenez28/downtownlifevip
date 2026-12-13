@@ -24,9 +24,9 @@ Para mucha gente en Venezuela, el ferry es parte del viaje a Margarita: el carro
 
 | Salida | Navieras | Duración aproximada | Ideal si vienes de |
 |---|---|---|---|
-| Puerto La Cruz | Conferry, Gran Cacique, Navibus | De 2 a 5 horas, según el barco | Caracas, Valencia, Maracay, Barcelona |
-| Cumaná | Gran Cacique (pasajeros), Naviarca (con carro) | El cruce más corto | El oriente del país |
-| La Guaira | Suspendido desde enero de 2025 | — | — |
+| Puerto La Cruz | [Conferry](../conferry-puerto-la-cruz-margarita/), Gran Cacique, [Navibus](../navibus-puerto-la-cruz-margarita/) | De 2 a 5 horas, según el barco | Caracas, Valencia, Maracay, Barcelona |
+| Cumaná | [Gran Cacique](../ferry-cumana-margarita/) (pasajeros), Naviarca (con carro) | El cruce más corto | El oriente del país |
+| La Guaira | [Suspendido desde enero de 2025](../ferry-la-guaira-margarita/) | — | — |
 
 **Puerto La Cruz** es la salida que usa la mayoría de la gente: tiene más navieras y más horarios. Los barcos rápidos tardan bastante menos que los ferris grandes, que son los que llevan más carros.
 

@@ -252,6 +252,8 @@
 
   // Clics en "Escríbenos por WhatsApp"
   document.addEventListener('click', function (e) {
+    var n = e.target.closest && e.target.closest('a.wa-naviera');
+    if (n) { if (loaded && window.gtag) window.gtag('event', 'click_naviera', { pagina: location.pathname, link_url: n.href, transport_type: 'beacon' }); return; }
     var a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
     if (!a || !loaded || /[?&]text=/.test(a.href)) return; // los botones de "compartir por WhatsApp" no cuentan
     if (window.gtag) window.gtag('event', 'click_whatsapp', { pagina: location.pathname, link_url: a.href, transport_type: 'beacon' });
