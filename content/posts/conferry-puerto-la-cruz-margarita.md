@@ -8,7 +8,7 @@ keywords: Conferry, Conferry Margarita, Conferry Puerto La Cruz, Conferry precio
 date: 2026-12-09
 order: 0
 cover: playa-el-yaque-muelle-margarita
-cover_alt: Muelle de madera sobre el mar turquesa en Isla de Margarita
+cover_alt: Muelle de madera en Playa El Yaque, Isla de Margarita
 draft: no
 ---
 

@@ -212,9 +212,9 @@ def date_picker(where, lang="es", dark=False):
     en = lang == "en"
     L = {"in": "Check-in" if en else "Llegada", "out": "Check-out" if en else "Salida",
          "g": "Guests" if en else "Viajeros", "b": "See dates and price on Airbnb" if en else "Ver precio para mis fechas",
-         "n": ("Minimum 3 nights. The final price, with everything included, is shown on Airbnb before you pay." if en
-               else "Mínimo 3 noches. El precio final, con todo incluido, lo ves en Airbnb antes de pagar."),
-         "err": "Choose your dates (minimum 3 nights)." if en else "Elige tus fechas (mínimo 3 noches)."}
+         "n": ("Minimum 2 nights. The final price, with everything included, is shown on Airbnb before you pay." if en
+               else "Mínimo 2 noches. El precio final, con todo incluido, lo ves en Airbnb antes de pagar."),
+         "err": "Choose your dates (minimum 2 nights)." if en else "Elige tus fechas (mínimo 2 noches)."}
     opts = "".join(f'<option value="{i}"{" selected" if i == 2 else ""}>{i}</option>' for i in range(1, 6))
     return f"""<form class="date-picker{' is-dark' if dark else ''}" data-airbnb="{book_url()}" data-where="{where}" data-err="{L['err']}" novalidate>
   <div class="dp-fields">
@@ -504,7 +504,7 @@ FAQ = [
     ("¿Está cerca de la playa?", "Sí. El apartamento está frente al mar, justo enfrente del club de playa Downtownbeach Margarita, y tiene acceso a la playa."),
     ("¿Hay estacionamiento?", "Sí, un puesto gratis en la cochera del edificio y estacionamiento gratuito en la calle."),
     ("¿Se puede teletrabajar?", "Sí. Hay wifi y una zona de trabajo privada con silla ergonómica, soporte para portátil y protector de sobretensiones."),
-    ("¿Hay descuentos por estancias largas?", "Sí: 10 % de descuento semanal y 10 % mensual. Aceptamos estancias de 3 a 60 noches."),
+    ("¿Hay descuentos por estancias largas?", "Sí: 10 % de descuento semanal y 10 % mensual. Aceptamos estancias de 2 a 60 noches."),
     ("¿Se puede fumar?", "No. El apartamento es un espacio libre de humo, también en los balcones."),
     ("¿Cuál es la política de cancelación?", "Semiestricta: reembolso completo si cancelas hasta 30 días antes de la llegada, del 50 % entre 30 y 7 días antes, y sin reembolso en los últimos 7 días. Si reservas con al menos 7 días de antelación, tienes además 24 horas desde la confirmación para cancelar gratis."),
     ("¿Es seguro pagar?", "Sí. El pago se hace a través de Airbnb, que lo protege con AirCover para huéspedes."),
@@ -712,7 +712,7 @@ def page_apartment():
         <table class="info-table" style="margin-bottom:16px">
           <tr><th>Llegada</th><td>A partir de las 16:00</td></tr>
           <tr><th>Salida</th><td>Antes de las 10:00</td></tr>
-          <tr><th>Estancia</th><td>De 3 a 60 noches</td></tr>
+          <tr><th>Estancia</th><td>De 2 a 60 noches</td></tr>
           <tr><th>Descuentos</th><td>10 % semanal y 10 % mensual</td></tr>
           <tr><th>Cancelación</th><td>Semiestricta: reembolso completo hasta 30 días antes. <a href="#normas">Ver detalles</a></td></tr>
         </table>

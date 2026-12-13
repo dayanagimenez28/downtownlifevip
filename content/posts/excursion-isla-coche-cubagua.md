@@ -8,8 +8,8 @@ keywords: Isla de Coche, Isla de Cubagua, excursión desde Margarita, cómo lleg
 date: 2026-10-17
 updated: 2026-10-19
 order: 5
-cover: vista-aerea-costa-isla-margarita
-cover_alt: Vista aérea de la costa de Isla de Margarita con edificios y playa
+cover: playa-punta-arenas-margarita
+cover_alt: Playa Punta Arenas, en la península de Macanao, frente al mar que separa Margarita de Coche
 ---
 
 Una de las cosas que más me gusta de Margarita es que no viene sola. Al sur, a menos de una hora en barco, están sus dos hermanas pequeñas: **Isla de Coche**, con playas de arena blanca y agua tranquila, y **Cubagua**, casi deshabitada y con las ruinas de la primera ciudad española de Sudamérica. Las tres forman el estado Nueva Esparta, y cada una tiene un ritmo completamente distinto.
