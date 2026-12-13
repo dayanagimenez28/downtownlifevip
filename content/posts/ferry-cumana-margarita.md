@@ -16,7 +16,7 @@ draft: no
 
 Para cruzar de **Cumaná a Margarita** la opción principal es **Gran Cacique Express**, que sale desde el terminal de ferrys de El Salado, en Cumaná, y llega a **Punta de Piedras**. En diciembre de 2026 el pasaje de un adulto cuesta **26 dólares** en clase turística y **32 dólares** en VIP, y niños de 3 a 7 años, adultos mayores y personas con discapacidad pagan **13 dólares**. Es el cruce por mar más corto hasta la isla.
 
-<p class="aviso-boletos">Esta guía no vende boletos: el de Gran Cacique se compra en <a href="https://grancacique.com.ve/" target="_blank" rel="noopener">grancacique.com.ve</a> o por WhatsApp al <a class="wa-naviera" href="https://wa.me/584120801540" target="_blank" rel="noopener">+58 412-080-1540</a>. Pero si vienes a Margarita y buscas dónde quedarte, <a href="https://wa.me/qr/YEER4SHRSWEZF1" target="_blank" rel="noopener">escríbenos por WhatsApp</a> y te ayudamos 😊</p>
+<p class="aviso-boletos">Esta guía no vende boletos: el de Gran Cacique se compra en <a href="https://grancacique.com.ve/" target="_blank" rel="noopener">grancacique.com.ve</a> o por WhatsApp al +58 412-080-1540. Pero si vienes a Margarita y buscas dónde quedarte, <a href="https://wa.me/qr/YEER4SHRSWEZF1" target="_blank" rel="noopener">escríbenos por WhatsApp</a> y te ayudamos 😊</p>
 
 Aquí tienes los precios actualizados, cómo comprar el boleto y qué hacer si quieres cruzar con tu carro.
 
@@ -47,13 +47,15 @@ Estos son los precios que Gran Cacique publica en su web para la ruta Cumaná �
 Gran Cacique tiene varios canales oficiales:
 
 - **Web:** grancacique.com.ve, donde también puedes consultar las tarifas del día.
-- **WhatsApp:** <a class="wa-naviera" href="https://wa.me/584120801540" target="_blank" rel="noopener">+58 412-080-1540</a>, con atención las 24 horas.
+- **WhatsApp:** +58 412-080-1540, con atención las 24 horas.
 - **Telegram:** el bot @gcnvbot.
 - **Taquilla** en el terminal de ferrys de El Salado, en Cumaná, y en Punta de Piedras.
 
 Aceptan **tarjetas de crédito y débito (Visa y Mastercard), transferencia, pago móvil** y **efectivo** (este último solo en taquilla). Si eres de fuera, es de las pocas navieras que acepta tarjeta: confírmalo al comprar.
 
 **Cambios y reembolsos:** cambiar la fecha cuesta un 25 % del boleto, según disponibilidad. Si decides no viajar, te devuelven el 50 %. Si es la naviera la que cancela o cambia la salida, puedes cambiar de fecha gratis o pedir el 100 % del dinero.
+
+[[buscador]]
 
 ## Horarios
 

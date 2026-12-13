@@ -56,6 +56,8 @@ Ojo con un detalle: las **tasas portuarias** no suelen ir incluidas en el pasaje
 
 Mi consejo: **compra con tiempo**, sobre todo en Carnaval, Semana Santa, agosto y diciembre. En esas fechas los cupos para carros se agotan rapidísimo, y los itinerarios pueden cambiar de una semana a otra.
 
+[[buscador]]
+
 ## Viajar con tu carro
 
 Llevar el carro a Margarita es muy buena idea, porque la isla se recorre mucho mejor así. Ten en cuenta:

@@ -533,6 +533,10 @@ def parse_post(path):
             meta[k.strip()] = v.strip().strip('"')
     md = markdown.Markdown(extensions=["toc", "tables", "attr_list"], extension_configs={"toc": {"toc_depth": "2"}})
     body = md.convert(m.group(2))
+    # Buscador de fechas en mitad del artículo (justo después de "Cómo comprar el boleto")
+    body = body.replace("<p>[[buscador]]</p>", '<div class="cta-inline cta-dates cta-medio"><div><strong>¿Ya tienes tu pasaje? Asegura dónde quedarte</strong>'
+        '<p>Mira si tenemos libres tus fechas en nuestro apartamento frente al mar en Pampatar. Te lleva directo a Airbnb con tus fechas puestas.</p></div>'
+        + date_picker('articulo-pasaje') + '</div>')
     words = len(re.sub(r"<[^>]+>", " ", body).split())
     faq = []
     fm = re.search(r"^## (?:Preguntas frecuentes|Frequently asked questions)\s*$(.*?)(?=^## |\Z)", m.group(2), re.S | re.M)
