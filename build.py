@@ -901,8 +901,8 @@ def page_post(post, posts, pair=None):
         "side_t": "Stay by the sea" if en else "Quédate frente al mar",
         "side_p": "2 bedrooms, a balcony over the Caribbean and a pool in Pampatar. Up to 5 guests." if en else "2 dormitorios, balcón al Caribe y piscina en Pampatar. Hasta 5 viajeros.",
         "side_b": "Book" if en else "Reservar",
-        "wa": (("Questions about the apartment?", "Message us on WhatsApp about staying in Pampatar. We don't sell ferry or flight tickets.", "Ask about the apartment") if en
-               else ("¿Preguntas sobre el apartamento?", "Escríbenos por WhatsApp si quieres quedarte en Pampatar. Ojo: no vendemos boletos de ferry ni de avión.", "Preguntar por el apartamento")),
+        "wa": (("Questions about the apartment?", "Message us on WhatsApp about staying in Pampatar.", "Ask about the apartment") if en
+               else ("¿Preguntas sobre el apartamento?", "Escríbenos por WhatsApp si quieres quedarte en Pampatar.", "Preguntar por el apartamento")),
         "more_e": "Keep reading" if en else "Sigue leyendo",
         "more_h": "More ideas for your trip" if en else "Más ideas para tu viaje",
         "pair": "Lee este artículo en español" if en else "Read this article in English",
