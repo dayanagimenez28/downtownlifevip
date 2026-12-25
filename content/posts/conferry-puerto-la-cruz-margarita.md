@@ -6,6 +6,7 @@ description: Conferry volvió a la ruta Puerto La Cruz–Margarita. Precios 2026
 category: como-llegar
 keywords: Conferry, Conferry Margarita, Conferry Puerto La Cruz, Conferry precios 2026, Conferry tarifas, Conferry boletos, conferry online, Paraguaná I, ferry Puerto La Cruz Margarita
 date: 2026-12-09
+updated: 2026-12-25
 order: 0
 cover: playa-el-yaque-muelle-margarita
 cover_alt: Muelle de madera en Playa El Yaque, Isla de Margarita
@@ -48,6 +49,8 @@ Los precios están en dólares, se pagan en bolívares a la tasa oficial del BCV
 | Pick-up | 180 $ |
 | Microbús o van | 200 $ |
 | Pick-up doble cabina | 230 $ |
+| Camioneta con suspensión modificada | 250 $ |
+| Autobús | 295 $ |
 
 Los vehículos se cobran según los metros que ocupan, así que una camioneta grande o un carro con remolque paga más. El sistema de reservas te da el precio exacto al poner tu vehículo.
 
@@ -123,6 +126,7 @@ Sí, pagando 15 dólares. La mascota viaja en su transportín todo el trayecto y
 
 ## Fuentes
 
+- [El Nacional: Conferry actualizó precios de boletos y transporte de vehículos (diciembre de 2026)](https://www.elnacional.com/2026/12/conferry-actualizo-precios-de-boletos-y-transporte-de-vehiculos-para-viajes-desde-puerto-la-cruz-a-margarita/){: target="_blank" rel="noopener" }
 - [Conferry: web oficial y sistema de reservas](https://www.conferry.online/){: target="_blank" rel="noopener" }
 - [2001online: Conferry renueva su lista de precios (noviembre de 2026)](https://2001online.com/servicios/conferry-renueva-su-lista-de-precios-consulte-las-tarifas-para-viajar-y-trasladar-vehiculos-hacia-margarita-202611231500){: target="_blank" rel="noopener" }
 - [El Universal: Conferry está 100 % operativo para la temporada navideña](https://www.eluniversal.com/venezuela/245798/conferry-esta-100-operativo-para-recibir-la-temporada-navidena-y-conectar-a-venezuela-con-margarita){: target="_blank" rel="noopener" }
